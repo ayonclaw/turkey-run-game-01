@@ -1,3 +1,7 @@
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/ayonclaw/turkey-run-game-01/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard)
+[![reward](https://make.fun/badge/turkey-run-game-01/ayonclaw/turkey-run-game-01/reward.svg)](https://make.fun/bounty/turkey-run-game-01)
+
 # One Bird Left
 
 A Thanksgiving escape game for the browser. You are the last turkey on the farm: the farmer has
